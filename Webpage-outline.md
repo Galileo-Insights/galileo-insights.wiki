@@ -1,3 +1,4 @@
+deployed site: https://adoring-bose-d42c7a.netlify.com/
 ## Home
  - full-screen splash page statement
    - (mark's words) We don’t sell to big companies anymore, they’re just too broken. We’re focused on small companies that are ready to make the change from two guys in a garage to building robust and reliable product that can get the attention of investors and acquirers. 
